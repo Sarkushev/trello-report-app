@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f8f9fa;
+    color: #333;
+}
+
+h1 {
+    color: #222;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.members-list {
+    margin: 15px 0;
+}
+
+.members-list label {
+    display: block;
+    padding: 4px 0;
+}
+
+input[type="date"] {
+    padding: 5px;
+    margin: 5px 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.btn {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 48%;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+}

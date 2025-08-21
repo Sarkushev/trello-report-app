@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+instance/
+*.xlsx
+.DS_Store
+*.log
+venv/
+env/
+*.sqlite3
